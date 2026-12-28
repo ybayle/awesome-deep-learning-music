@@ -361,6 +361,8 @@ The list of conferences, journals and aggregators used to gather the proposed ma
 
 [Go back to top](https://github.com/ybayle/awesome-deep-learning-music#deep-learning-for-music-dl4m-)
 
+* [SunoPull AI Music Provenance & License Audit Benchmarks (2026)](https://github.com/cherryyan1987/sunopull-ai-music-license-audit) — Reproducible empirical audit of code-vs-weight commercial licensing across 14 open-source AI music models ([Zenodo DOI: 10.5281/zenodo.25704186](https://doi.org/10.5281/zenodo.25704186)) and 52-track spectral shimmer & provenance dataset ([Zenodo DOI: 10.5281/zenodo.25472052](https://doi.org/10.5281/zenodo.25472052); [SunoPull Research](https://sunopull.com/about?utm_source=github&utm_medium=awesome_pr&utm_campaign=sr2026_02)).
+
 #### Deep learning
 
 - [DLPaper2Code: Auto-generation of Code from Deep Learning Research Papers](https://arxiv.org/abs/1711.03543) -
